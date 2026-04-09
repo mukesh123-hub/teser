@@ -1,0 +1,94 @@
+[
+  {
+    "timestamp": "2026-04-08T18:16:38.266582+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.267533+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.278945+00:00",
+    "event": "reset",
+    "ticket_id": "T002",
+    "action": null,
+    "reward": null,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.288499+00:00",
+    "event": "step",
+    "ticket_id": "T002",
+    "action": {
+      "category": "account",
+      "priority": "high",
+      "action_type": "reply",
+      "response_text": ""
+    },
+    "reward": 0.6,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.317776+00:00",
+    "event": "reset",
+    "ticket_id": "T003",
+    "action": null,
+    "reward": null,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.331245+00:00",
+    "event": "step",
+    "ticket_id": "T003",
+    "action": {
+      "category": "technical",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": "crash update investigate sorry team"
+    },
+    "reward": 1.0,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.363390+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.385409+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:16:38.402481+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  }
+]

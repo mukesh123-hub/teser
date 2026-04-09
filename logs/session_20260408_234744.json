@@ -1,0 +1,270 @@
+[
+  {
+    "timestamp": "2026-04-08T18:17:45.036577+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.037201+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.049914+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.061662+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "technical",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 0.7,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.091158+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.101378+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "low",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 0.7,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.115594+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.128089+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "close",
+      "response_text": ""
+    },
+    "reward": 0.6,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.142708+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.156859+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "technical",
+      "priority": "low",
+      "action_type": "close",
+      "response_text": ""
+    },
+    "reward": 0.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.172308+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.186586+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.201513+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.214948+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.228274+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.241381+00:00",
+    "event": "reset",
+    "ticket_id": "T003",
+    "action": null,
+    "reward": null,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.254117+00:00",
+    "event": "step",
+    "ticket_id": "T003",
+    "action": {
+      "category": "technical",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": "We're sorry to hear the app crash after the latest update. Our team will investigate this immediately."
+    },
+    "reward": 1.0,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.268796+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.281031+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.298608+00:00",
+    "event": "reset",
+    "ticket_id": "T002",
+    "action": null,
+    "reward": null,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.312545+00:00",
+    "event": "step",
+    "ticket_id": "T002",
+    "action": {
+      "category": "account",
+      "priority": "high",
+      "action_type": "reply",
+      "response_text": ""
+    },
+    "reward": 0.6,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.328000+00:00",
+    "event": "reset",
+    "ticket_id": "T003",
+    "action": null,
+    "reward": null,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.342962+00:00",
+    "event": "step",
+    "ticket_id": "T003",
+    "action": {
+      "category": "technical",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": "crash update investigate sorry team"
+    },
+    "reward": 1.0,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.375662+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.397737+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-08T18:17:45.422092+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  }
+]

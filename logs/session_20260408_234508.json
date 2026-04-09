@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-04-08T18:15:08.564470+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  }
+]

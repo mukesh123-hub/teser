@@ -1,0 +1,20 @@
+name: support-ticket-triage
+version: "1.0"
+description: Customer support ticket triage environment for AI agent evaluation
+tasks:
+  - id: easy
+    name: Category Classification
+    description: Identify the correct ticket category
+    level: easy
+  - id: medium
+    name: Full Triage
+    description: Predict category, priority, and action
+    level: medium
+  - id: hard
+    name: Resolution Generation
+    description: Full triage plus generate a response
+    level: hard
+reward:
+  min: 0.0
+  max: 1.0
+  type: dense
