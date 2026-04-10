@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  support-env:
+    build: .
+    container_name: support-ticket-triage
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7860/tasks"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
