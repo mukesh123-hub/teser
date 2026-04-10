@@ -1,0 +1,65 @@
+[
+  {
+    "timestamp": "2026-04-10T09:30:33.544207+00:00",
+    "event": "reset",
+    "ticket_id": "T001",
+    "action": null,
+    "reward": null,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-10T09:30:33.549562+00:00",
+    "event": "step",
+    "ticket_id": "T001",
+    "action": {
+      "category": "billing",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "easy"
+  },
+  {
+    "timestamp": "2026-04-10T09:30:33.572487+00:00",
+    "event": "reset",
+    "ticket_id": "T002",
+    "action": null,
+    "reward": null,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-10T09:30:33.596410+00:00",
+    "event": "step",
+    "ticket_id": "T002",
+    "action": {
+      "category": "account",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": ""
+    },
+    "reward": 1.0,
+    "task_level": "medium"
+  },
+  {
+    "timestamp": "2026-04-10T09:30:33.618925+00:00",
+    "event": "reset",
+    "ticket_id": "T003",
+    "action": null,
+    "reward": null,
+    "task_level": "hard"
+  },
+  {
+    "timestamp": "2026-04-10T09:30:33.634880+00:00",
+    "event": "step",
+    "ticket_id": "T003",
+    "action": {
+      "category": "technical",
+      "priority": "high",
+      "action_type": "escalate",
+      "response_text": "crash update investigate sorry team"
+    },
+    "reward": 1.0,
+    "task_level": "hard"
+  }
+]
